@@ -1,0 +1,8 @@
+1
+/var/lib/postgresql/18/docker
+1777896313
+5432
+/var/run/postgresql
+*
+   180032         0
+ready   
